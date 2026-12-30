@@ -44,7 +44,7 @@ services:
         condition: service_healthy
 
   redis:
-    image: redis:7@sha256:c6eabf748fc7a61dbb5a705c78bcf3d6377b1127a97d0ce965c11c44ba46896f
+    image: redis:7@sha256:19f8c410eb398a34e767a57c9fd37cb9fb6e8c7b34439db8e8b856d861c10669
     # ไม่เปิด port ออกนอก stack — มีแต่ app ที่ต้องใช้ และการเปิดทิ้งไว้คือ
     # การเปิด store ที่ไม่มีรหัสผ่านให้ทั้งเครื่อง
     healthcheck:
